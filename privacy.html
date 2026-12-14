@@ -41,11 +41,12 @@
   <li>the <b>display name</b> you set in Settings → Player Profile ("Player" if you don't set one);</li>
   <li>your <b>scores</b> (best campaign progress and best Endless result in each era) and basic progress: furthest era and wave, number of rebirths;</li>
   <li>the <b>app version</b>, when you were first and last online, and which days you played online (to count active players);</li>
-  <li>which inbox messages were delivered to you, and when you read them or claimed their gifts.</li>
+  <li>which inbox messages were delivered to you, and when you read them or claimed their gifts;</li>
+  <li>if Notifications are on, your phone's <b>push address</b> (a Firebase Cloud Messaging token), so we can send you notifications. It is deleted when you turn Notifications off in the game's Settings.</li>
 </ul>
-<p><b>Why:</b> to show leaderboards, deliver messages and gifts, help you when you contact support with your player ID, prevent cheating and abuse, and count active players. <b>Who sees it:</b> other players see only your display name and scores on the leaderboards. Your player ID is never shown to other players. Pick a display name that does not identify you if you prefer to stay anonymous.</p>
+<p><b>Why:</b> to show leaderboards, deliver messages, gifts and notifications, help you when you contact support with your player ID, prevent cheating and abuse, and count active players. <b>Who sees it:</b> other players see only your display name and scores on the leaderboards. Your player ID is never shown to other players. Pick a display name that does not identify you if you prefer to stay anonymous.</p>
 <p><b>Technical data:</b> like any website, the server sees your device's IP address when it connects. It is used only to protect the service from abuse (for example, limiting how often a device can register) and is deleted within about two days. The server does not receive your advertising ID, contacts, location, or any account details.</p>
-<p><b>Hosting:</b> the server runs on Cloudflare (Cloudflare Workers and D1), which processes this data on our behalf under <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare's privacy policy</a>. All connections are encrypted (HTTPS).</p>
+<p><b>Hosting:</b> the server runs on Cloudflare (Cloudflare Workers and D1), which processes this data on our behalf under <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare's privacy policy</a>. Push notifications are delivered by Google's Firebase Cloud Messaging, which handles the push address and the notification text under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>. All connections are encrypted (HTTPS).</p>
 <p><b>Offline:</b> the game works fully offline. If you never connect to the internet, nothing is sent.</p>
 
 <h2>3. Advertising (Google AdMob)</h2>
@@ -70,7 +71,7 @@
 <p>If in-app purchases are available in your country, they are processed entirely by Google Play. We receive only a confirmation of the purchase (such as an order number) so the game can deliver your item. We never receive your card number, bank details or billing address. See <a href="https://payments.google.com/payments/apis-secure/u/0/get_legal_document?ldo=0&amp;ldt=privacynotice">the Google Payments Privacy Notice</a>.</p>
 
 <h2>6. Notifications</h2>
-<p>If you allow them, the game schedules reminder notifications locally on your device. No data is sent to us to do this. Messages from the developer arrive in the in-game inbox when the game syncs (see section 2). You can turn notifications off in the game or in Android settings.</p>
+<p>If you allow notifications, the game schedules reminder notifications locally on your device, and we may send you push notifications about news, events and gifts (see section 2). You can turn all of them off with Settings → Notifications in the game, or in Android settings. You can turn notifications off in the game or in Android settings.</p>
 
 <h2>7. Links to other services</h2>
 <p>The game contains a link to our Discord community. Discord is a separate service with its own privacy policy. Anything you post or send us there, such as a name for the in-game Hall of Fame, is shared voluntarily and is only used for that purpose.</p>
@@ -79,7 +80,7 @@
 <p>The game is not directed at children under 13, and we do not knowingly collect personal information from them. The game itself collects only the limited game data described in section 2. Ad-related data is handled by Google as described above. If you believe a child has provided personal information through the game, contact us and we will help.</p>
 
 <h2>9. Data sharing and selling</h2>
-<p>We do not sell or rent personal data. Apart from the advertising and payment processing by Google and the server hosting by Cloudflare described above, no data is shared with third parties. Display names and scores are visible to other players on the leaderboards.</p>
+<p>We do not sell or rent personal data. Apart from the advertising, payment processing and push delivery by Google and the server hosting by Cloudflare described above, no data is shared with third parties. Display names and scores are visible to other players on the leaderboards.</p>
 
 <h2>10. Keeping and deleting your data</h2>
 <p>Your save data stays on your device until you choose Reset Save in the game's Settings, uninstall the game, or clear its data in Android settings. Each of these permanently deletes it.</p>
