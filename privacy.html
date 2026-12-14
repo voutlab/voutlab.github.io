@@ -1,26 +1,54 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
+<head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Chronicles TD Privacy Policy</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · Chronicles TD</title>
+<style>
+  body { margin: 0; font: 16px/1.65 system-ui, sans-serif; background: #071214; color: #d8efec; }
+  main { max-width: 720px; margin: 0 auto; padding: 40px 20px 64px; }
+  h1 { color: #fbbf24; margin-bottom: 4px; }
+  h2 { color: #5eead4; margin-top: 32px; font-size: 1.15rem; }
+  a { color: #5eead4; }
+  .meta { color: #8fb3ae; margin-top: 0; }
+  .summary { background: #0d2226; border: 1px solid #1f4a4f; border-radius: 12px; padding: 4px 18px; }
+</style>
+</head>
+<body>
 <main>
-<h1>Chronicles TD Privacy Policy</h1>
-<p>Chronicles TD (package com.chroniclestd.app) · Developer: VoutLab · Last updated: December 13, 2026</p>
+<h1>Privacy Policy</h1>
+<p class="meta">Chronicles TD (package com.chroniclestd.app) · Last updated: December 14, 2026</p>
 
 <p>This policy explains what information the Chronicles TD mobile game ("the game", "we") uses, why, and the choices you have. The game is developed by VoutLab, an independent developer.</p>
 
-<h2>In short</h2>
-<ul>
-  <li>Right now the game has no servers and no online accounts: your progress stays on your device.</li>
-  <li>Online features (such as leaderboards and Versus mode) are planned. Before any of them sends data to us, this policy will be updated and the game will tell you.</li>
-  <li>The game shows ads through Google AdMob. Google may collect device identifiers and related data to show and measure ads.</li>
-  <li>We never sell your personal data, and we never see your payment details.</li>
-</ul>
+<div class="summary">
+  <h2>In short</h2>
+  <ul>
+    <li>Your game progress is saved on your device. There are no logins, passwords or email sign-ups.</li>
+    <li>For online features (leaderboards and the in-game inbox), the game sends our server a random player ID, the display name you choose, your scores and basic progress. Section 2 lists everything.</li>
+    <li>The game shows ads through Google AdMob. Google may collect device identifiers and related data to show and measure ads.</li>
+    <li>We never sell your personal data, and we never see your payment details.</li>
+  </ul>
+</div>
 
 <h2>1. Information stored on your device</h2>
-<p>Your game progress, settings, the display name you choose, and in-game purchases or rewards are saved locally on your device. In the current version of the game, this data is not sent to us. If Android's backup is turned on for your Google account, Android may include this save data in your device backup, which Google handles under its own privacy policy.</p>
+<p>Your game progress, settings, the display name you choose, and in-game purchases or rewards are saved locally on your device. Only the limited information described in section 2 is sent to our server. If Android's backup is turned on for your Google account, Android may include this save data in your device backup, which Google handles under its own privacy policy.</p>
 
-<h2>2. Advertising (Google AdMob)</h2>
+<h2>2. Online features (our game server)</h2>
+<p>When your device is online, the game connects to our game server to run the leaderboards and the in-game inbox (news, messages and gifts from the developer). There is no login. On first connection the server gives your copy of the game a random <b>player ID</b> (for example P-AB12-CD34) and a secret key that proves later requests come from the same game. The server stores:</p>
+<ul>
+  <li>the player ID, and a scrambled (hashed) form of the secret key;</li>
+  <li>the <b>display name</b> you set in Settings → Player Profile ("Player" if you don't set one);</li>
+  <li>your <b>scores</b> (best campaign progress and best Endless result in each era) and basic progress: furthest era and wave, number of rebirths;</li>
+  <li>the <b>app version</b>, when you were first and last online, and which days you played online (to count active players);</li>
+  <li>which inbox messages were delivered to you, and when you read them or claimed their gifts.</li>
+</ul>
+<p><b>Why:</b> to show leaderboards, deliver messages and gifts, help you when you contact support with your player ID, prevent cheating and abuse, and count active players. <b>Who sees it:</b> other players see only your display name and scores on the leaderboards. Your player ID is never shown to other players. Pick a display name that does not identify you if you prefer to stay anonymous.</p>
+<p><b>Technical data:</b> like any website, the server sees your device's IP address when it connects. It is used only to protect the service from abuse (for example, limiting how often a device can register) and is deleted within about two days. The server does not receive your advertising ID, contacts, location, or any account details.</p>
+<p><b>Hosting:</b> the server runs on Cloudflare (Cloudflare Workers and D1), which processes this data on our behalf under <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare's privacy policy</a>. All connections are encrypted (HTTPS).</p>
+<p><b>Offline:</b> the game works fully offline. If you never connect to the internet, nothing is sent.</p>
+
+<h2>3. Advertising (Google AdMob)</h2>
 <p>The game uses Google AdMob to show ads, including banner ads, ads between waves, and optional rewarded ads you choose to watch. To serve and measure ads and to prevent fraud, Google and its partners may collect and process:</p>
 <ul>
   <li>your device's advertising ID and other device identifiers;</li>
@@ -31,48 +59,41 @@
 <p>This collection is done by Google, not by us. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a> and <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</p>
 <p>The game asks AdMob for family-friendly ads only. Ads are limited to a "PG" (parental guidance) content rating or lower.</p>
 
-<h2>3. Your choices about ads</h2>
+<h2>4. Your choices about ads</h2>
 <ul>
   <li><b>Consent (EEA, UK and Switzerland):</b> if you are in these regions, the game asks for your consent before personalized ads are shown. You can change your choice at any time in the game's Settings → "Privacy &amp; ad choices".</li>
   <li><b>Advertising ID:</b> you can reset or delete your advertising ID, or opt out of personalized ads, in your Android settings (Settings → Google → Ads, or Settings → Privacy → Ads).</li>
   <li><b>Optional ads:</b> rewarded ads are only shown when you choose to watch one.</li>
 </ul>
 
-<h2>4. In-app purchases</h2>
+<h2>5. In-app purchases</h2>
 <p>If in-app purchases are available in your country, they are processed entirely by Google Play. We receive only a confirmation of the purchase (such as an order number) so the game can deliver your item. We never receive your card number, bank details or billing address. See <a href="https://payments.google.com/payments/apis-secure/u/0/get_legal_document?ldo=0&amp;ldt=privacynotice">the Google Payments Privacy Notice</a>.</p>
 
-<h2>5. Notifications</h2>
-<p>If you allow them, the game schedules reminder notifications locally on your device. No data is sent to us to do this. You can turn notifications off in the game or in Android settings.</p>
+<h2>6. Notifications</h2>
+<p>If you allow them, the game schedules reminder notifications locally on your device. No data is sent to us to do this. Messages from the developer arrive in the in-game inbox when the game syncs (see section 2). You can turn notifications off in the game or in Android settings.</p>
 
-<h2>6. Links to other services</h2>
+<h2>7. Links to other services</h2>
 <p>The game contains a link to our Discord community. Discord is a separate service with its own privacy policy. Anything you post or send us there, such as a name for the in-game Hall of Fame, is shared voluntarily and is only used for that purpose.</p>
 
-<h2>7. Children</h2>
-<p>The game is not directed at children under 13, and we do not knowingly collect personal information from them. The game itself collects no personal information; ad-related data is handled by Google as described above. If you believe a child has provided personal information through the game, contact us and we will help.</p>
+<h2>8. Children</h2>
+<p>The game is not directed at children under 13, and we do not knowingly collect personal information from them. The game itself collects only the limited game data described in section 2. Ad-related data is handled by Google as described above. If you believe a child has provided personal information through the game, contact us and we will help.</p>
 
-<h2>8. Data sharing and selling</h2>
-<p>We do not sell or rent personal data. Apart from the advertising and payment processing by Google described above, no data is shared with third parties.</p>
+<h2>9. Data sharing and selling</h2>
+<p>We do not sell or rent personal data. Apart from the advertising and payment processing by Google and the server hosting by Cloudflare described above, no data is shared with third parties. Display names and scores are visible to other players on the leaderboards.</p>
 
-<h2>9. Keeping and deleting your data</h2>
-<p>Your save data stays on your device until you choose Reset Save in the game's Settings, uninstall the game, or clear its data in Android settings. Each of these permanently deletes it. Ad-related data is kept by Google according to its own policies. You can reset your advertising ID at any time.</p>
+<h2>10. Keeping and deleting your data</h2>
+<p>Your save data stays on your device until you choose Reset Save in the game's Settings, uninstall the game, or clear its data in Android settings. Each of these permanently deletes it.</p>
+<p>Server data (section 2) is kept while you keep playing online. Records that have not been online for 12 months may be deleted. You can ask us to delete your server data at any time: email <a href="mailto:voutlab26@gmail.com">voutlab26@gmail.com</a> with your player ID (Settings → Player Profile → Copy). We delete it within 30 days, and your scores leave the leaderboards. Your progress on your device is not affected. If you have lost your player ID, tell us your display name and we will do our best to find the record.</p>
+<p>Ad-related data is kept by Google according to its own policies. You can reset your advertising ID at any time.</p>
 
-<h2>10. Security</h2>
-<p>Data exchanged with Google's ad and payment services is encrypted in transit (HTTPS).</p>
-
-<h2>11. Planned online features</h2>
-<p>We plan to add online features to the game, such as Endless-mode leaderboards, Versus mode, and reward distribution. These features will need a server. When they arrive, the game may send us data such as your chosen display name, scores and game statistics, a game-generated player ID, and basic technical information (app version, device type) needed to run and secure them.</p>
-<p>Before any such feature is released, we will:</p>
-<ul>
-  <li>update this policy to describe exactly what is collected, why, how long it is kept, and how to request its deletion;</li>
-  <li>announce the change in the game, and ask for your consent where the law requires it;</li>
-  <li>update the game's Data safety information on Google Play.</li>
-</ul>
-<p>Until then, no gameplay data leaves your device except as described in sections 2 and 4.</p>
+<h2>11. Security</h2>
+<p>Data exchanged with our game server and with Google's ad and payment services is encrypted in transit (HTTPS). The server stores only a scrambled (hashed) form of each game's secret key, and its administration is protected by a secret key and limited attempts.</p>
 
 <h2>12. Changes to this policy</h2>
-<p>We may update this policy, for example when we add features. The date at the top shows the latest version. Significant changes will also be announced in the game or on our Discord.</p>
+<p>We may update this policy, for example when we add features (such as Versus mode). The date at the top shows the latest version. Significant changes will also be announced in the game or on our Discord.</p>
 
 <h2>13. Contact</h2>
 <p>Questions or requests about privacy: <a href="mailto:voutlab26@gmail.com">voutlab26@gmail.com</a></p>
 </main>
+</body>
 </html>
