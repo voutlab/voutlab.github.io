@@ -17,7 +17,7 @@
 <body>
 <main>
 <h1>Privacy Policy</h1>
-<p class="meta">Chronicles TD (package com.chroniclestd.app) · Last updated: December 14, 2026</p>
+<p class="meta">Chronicles TD (package com.chroniclestd.app) · Last updated: December 19, 2026</p>
 
 <p>This policy explains what information the Chronicles TD mobile game ("the game", "we") uses, why, and the choices you have. The game is developed by VoutLab, an independent developer.</p>
 
@@ -25,7 +25,8 @@
   <h2>In short</h2>
   <ul>
     <li>Your game progress is saved on your device. There are no logins, passwords or email sign-ups.</li>
-    <li>For online features (leaderboards and the in-game inbox), the game sends our server a random player ID, the display name you choose, your scores and basic progress. Section 2 lists everything.</li>
+    <li>For online features (tournaments, leaderboards, player profiles and the in-game inbox), the game sends our server a random player ID, the display name you choose, your scores and basic progress. Section 2 lists everything.</li>
+    <li>Other players can see your display name, scores and public profile, but never your player ID.</li>
     <li>The game shows ads through Google AdMob. Google may collect device identifiers and related data to show and measure ads.</li>
     <li>We never sell your personal data, and we never see your payment details.</li>
   </ul>
@@ -35,20 +36,26 @@
 <p>Your game progress, settings, the display name you choose, and in-game purchases or rewards are saved locally on your device. Only the limited information described in section 2 is sent to our server. If Android's backup is turned on for your Google account, Android may include this save data in your device backup, which Google handles under its own privacy policy.</p>
 
 <h2>2. Online features (our game server)</h2>
-<p>When your device is online, the game connects to our game server to run the leaderboards and the in-game inbox (news, messages and gifts from the developer). There is no login. On first connection the server gives your copy of the game a random <b>player ID</b> (for example P-AB12-CD34) and a secret key that proves later requests come from the same game. The server stores:</p>
+<p>When your device is online, the game connects to our game server to run tournaments, leaderboards, player profiles and the in-game inbox (news, messages and gifts from the developer). There is no login. On first connection the server gives your copy of the game a random <b>player ID</b> (for example P-AB12-CD34) and a secret key that proves later requests come from the same game. The server stores:</p>
 <ul>
   <li>the player ID, and a scrambled (hashed) form of the secret key;</li>
   <li>the <b>display name</b> you set in Settings → Player Profile ("Player" if you don't set one);</li>
-  <li>your <b>scores</b> (best campaign progress and best Endless result in each era) and basic progress: furthest era and wave, number of rebirths;</li>
+  <li>your <b>progress</b>: furthest era and wave, and number of rebirths. Older versions of the game also sent campaign and Endless scores;</li>
+  <li>your <b>tournament results</b>: your best wave in each tournament and when you reached it, how many runs you started, and when your latest run began (to check that scores are possible);</li>
+  <li>your <b>profile items</b>: the avatars, frames and trophies you own, when you received them, and the avatar and frame you are using;</li>
+  <li>a random <b>public profile code</b>, used to open your profile from the leaderboard without revealing your player ID;</li>
   <li>the <b>app version</b>, when you were first and last online, and which days you played online (to count active players);</li>
+  <li>while the game is open, whether you are in the menu or in a battle. This is held only in the server's temporary memory, not in the database, and is dropped a few minutes after you leave. A short list of the latest activity (such as a new score or a claimed gift) is held there too, until newer activity replaces it;</li>
+  <li>if your player ID is banned for cheating or abuse, the ban and its reason;</li>
   <li>whether the app was <b>installed from Google Play or from an APK file</b>, and a short fingerprint of the app's signing certificate (to recognise modified copies; it identifies the app build, not you);</li>
   <li>which inbox messages were delivered to you, and when you read them or claimed their gifts;</li>
   <li>if Notifications are on, your phone's <b>push address</b> (a Firebase Cloud Messaging token), so we can send you notifications. It is deleted when you turn Notifications off in the game's Settings.</li>
 </ul>
-<p><b>Why:</b> to show leaderboards, deliver messages, gifts and notifications, help you when you contact support with your player ID, prevent cheating and abuse, and count active players. <b>Who sees it:</b> other players see only your display name and scores on the leaderboards. Your player ID is never shown to other players. Pick a display name that does not identify you if you prefer to stay anonymous.</p>
+<p><b>Why:</b> to run tournaments and send their rewards, show leaderboards and profiles, deliver messages, gifts and notifications, help you when you contact support with your player ID, prevent cheating and abuse, and count active players.</p>
+<p><b>What other players see:</b> on the leaderboards, your display name, avatar, frame, best wave and number of runs. If they open your profile, they also see your trophies, furthest era and wave, number of rebirths, and when you first played online. Your player ID is never shown to other players. Pick a display name that does not identify you if you prefer to stay anonymous.</p>
 <p><b>Technical data:</b> like any website, the server sees your device's IP address when it connects. It is used only to protect the service from abuse (for example, limiting how often a device can register) and is deleted within about two days. The server does not receive your advertising ID, contacts, location, or any account details.</p>
 <p><b>Hosting:</b> the server runs on Cloudflare (Cloudflare Workers and D1), which processes this data on our behalf under <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare's privacy policy</a>. Push notifications are delivered by Google's Firebase Cloud Messaging, which handles the push address and the notification text under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>. All connections are encrypted (HTTPS).</p>
-<p><b>Offline:</b> the game works fully offline. If you never connect to the internet, nothing is sent.</p>
+<p><b>Offline:</b> the campaign works offline; tournaments, leaderboards and the inbox need a connection. If you never connect to the internet, nothing is sent.</p>
 
 <h2>3. Advertising (Google AdMob)</h2>
 <p>The game uses Google AdMob to show ads, including banner ads, ads between waves, and optional rewarded ads you choose to watch. To serve and measure ads and to prevent fraud, Google and its partners may collect and process:</p>
@@ -60,6 +67,7 @@
 </ul>
 <p>This collection is done by Google, not by us. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a> and <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</p>
 <p>The game asks AdMob for family-friendly ads only. Ads are limited to a "PG" (parental guidance) content rating or lower.</p>
+<p><b>Ad-blocker check:</b> to tell you when a blocker stops ads from loading, the game tries to reach Google's connection-test and ad servers, and checks on your device whether a VPN or private DNS is active. Google sees your IP address when the game contacts its servers. The result stays on your device and is not sent to us.</p>
 
 <h2>4. Your choices about ads</h2>
 <ul>
@@ -68,11 +76,12 @@
   <li><b>Optional ads:</b> rewarded ads are only shown when you choose to watch one.</li>
 </ul>
 
-<h2>5. In-app purchases</h2>
+<h2>5. In-app purchases and Google Play</h2>
+<p>The game asks Google Play whether a newer version is available, so it can offer you the update.</p>
 <p>If in-app purchases are available in your country, they are processed entirely by Google Play. We receive only a confirmation of the purchase (such as an order number) so the game can deliver your item. We never receive your card number, bank details or billing address. See <a href="https://payments.google.com/payments/apis-secure/u/0/get_legal_document?ldo=0&amp;ldt=privacynotice">the Google Payments Privacy Notice</a>.</p>
 
 <h2>6. Notifications</h2>
-<p>If you allow notifications, the game schedules reminder notifications locally on your device, and we may send you push notifications about news, events and gifts (see section 2). You can turn all of them off with Settings → Notifications in the game, or in Android settings. You can turn notifications off in the game or in Android settings.</p>
+<p>If you allow notifications, the game schedules reminder notifications locally on your device, and we may send you push notifications about news, events and gifts (see section 2). You can turn all of them off with Settings → Notifications in the game, or in Android settings.</p>
 
 <h2>7. Links to other services</h2>
 <p>The game contains a link to our Discord community. Discord is a separate service with its own privacy policy. Anything you post or send us there, such as a name for the in-game Hall of Fame, is shared voluntarily and is only used for that purpose.</p>
@@ -81,11 +90,13 @@
 <p>The game is not directed at children under 13, and we do not knowingly collect personal information from them. The game itself collects only the limited game data described in section 2. Ad-related data is handled by Google as described above. If you believe a child has provided personal information through the game, contact us and we will help.</p>
 
 <h2>9. Data sharing and selling</h2>
-<p>We do not sell or rent personal data. Apart from the advertising, payment processing and push delivery by Google and the server hosting by Cloudflare described above, no data is shared with third parties. Display names and scores are visible to other players on the leaderboards.</p>
+<p>We do not sell or rent personal data. Apart from the advertising, payment processing and push delivery by Google and the server hosting by Cloudflare described above, no data is shared with third parties. Leaderboards and public profiles are visible to other players, as described in section 2.</p>
 
 <h2>10. Keeping and deleting your data</h2>
-<p>Your save data stays on your device until you choose Reset Save in the game's Settings, uninstall the game, or clear its data in Android settings. Each of these permanently deletes it.</p>
-<p>Server data (section 2) is kept while you keep playing online. Records that have not been online for 12 months may be deleted. You can ask us to delete your server data at any time: email <a href="mailto:voutlab26@gmail.com">voutlab26@gmail.com</a> with your player ID (Settings → Player Profile → Copy). We delete it within 30 days, and your scores leave the leaderboards. Your progress on your device is not affected. If you have lost your player ID, tell us your display name and we will do our best to find the record.</p>
+<p>Your save data stays on your device until you choose Reset Save in the game's Settings, uninstall the game, or clear its data in Android settings. If Android's backup is on, a copy may stay in your Google account backup, and the game can offer to restore it after you reinstall.</p>
+<p>Server data (section 2) is kept while you keep playing online. Records that have not been online for 12 months are deleted automatically.</p>
+<p><b>Reset Save also deletes your server data</b> if you are online when you use it. Uninstalling the game or clearing its data does not: those records are deleted after 12 months, or sooner if you ask. You can ask us at any time: email <a href="mailto:voutlab26@gmail.com">voutlab26@gmail.com</a> with your player ID (Settings → Player Profile → Copy). We delete it within 30 days, and your scores leave the leaderboards. Your progress on your device is not affected. If you have lost your player ID, tell us your display name and we will do our best to find the record.</p>
+<p>After a deletion, our administration log may still hold the bare player ID (for example, to record that it was deleted) for up to 12 months. Backup copies of the server database may still contain your data until newer backups replace them.</p>
 <p>Ad-related data is kept by Google according to its own policies. You can reset your advertising ID at any time.</p>
 
 <h2>11. Security</h2>
